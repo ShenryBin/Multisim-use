@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.DS_Store
+.env*
+out/
+*.log
+*.docx
+*.ms14
+!windows/base_clean.ms14
+!windows/base_with_xsc1.ms14
+windows/.com_daemon.*
+windows/codex_*
+windows/run_codex_tek.ps1
